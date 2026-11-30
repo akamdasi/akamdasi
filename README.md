@@ -1,69 +1,83 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Akam Dasi, Azure DevOps Engineer. Ship faster on Azure. Secure every release." width="100%">
+  <img src="assets/hero.svg" alt="Akam Dasi, Azure DevOps Engineer. Ship faster on Azure. Secure every release." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://akamdasi.github.io"><img src="https://img.shields.io/badge/Portfolio-akamdasi.github.io-121A2B?style=for-the-badge&labelColor=E3C27A&logoColor=121A2B" alt="Portfolio"></a>
+  <img src="assets/typing.svg" alt="I help teams ship faster on Azure, with security built into every release" width="620">
+</p>
+
+<p align="center">
+  <a href="https://akamdasi.github.io"><img src="https://img.shields.io/badge/Portfolio-akamdasi.github.io-121A2B?style=for-the-badge&labelColor=E3C27A" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/dasiakam"><img src="https://img.shields.io/badge/LinkedIn-dasiakam-1F3A6B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://medium.com/@akamdasi"><img src="https://img.shields.io/badge/Medium-@akamdasi-121A2B?style=for-the-badge&logo=medium&logoColor=E3C27A" alt="Medium"></a>
   <a href="mailto:dasiakam@gmail.com"><img src="https://img.shields.io/badge/Email-dasiakam@gmail.com-121A2B?style=for-the-badge&logo=gmail&logoColor=E3C27A" alt="Email"></a>
 </p>
 
-## About me
-
-I help engineering teams **ship faster on Azure while building security into the release process**. I've spent 8+ years in Azure DevOps, Infrastructure as Code and application delivery across healthcare and financial services, at **CVS Health, Accenture and Citi**.
-
-I also build AI agent applications that read pipeline and deployment logs, surface the likely root cause and suggest a fix, **with human approval before any change**.
-
-> *"Make the safe path the easy path, and speed follows."*
-
-## Impact at a glance
+<br>
 
 <table>
   <tr>
-    <td align="center" width="25%"><h2>80%+</h2><sub>faster deployments with policy-compliant Azure pipelines</sub></td>
-    <td align="center" width="25%"><h2>35%</h2><sub>lower mean time to recovery across 150+ monthly failures</sub></td>
-    <td align="center" width="25%"><h2>99.98%</h2><sub>uptime across 4 AKS clusters and 20 services</sub></td>
-    <td align="center" width="25%"><h2>2 hrs</h2><sub>environment builds with Terraform, down from 2 days</sub></td>
+    <td width="62%" valign="top">
+      <h3>About me</h3>
+      I help engineering teams <b>ship faster on Azure while building security into the release process</b>. 8+ years in Azure DevOps, Infrastructure as Code and application delivery across healthcare and financial services, at <b>CVS Health, Accenture and Citi</b>.
+      <br><br>
+      I also build AI agents that read pipeline and deployment logs, surface the likely root cause and suggest a fix, <b>with human approval before any change</b>.
+      <br><br>
+      <i>"Make the safe path the easy path, and speed follows."</i>
+    </td>
+    <td width="38%" valign="top">
+      <h3>Right now</h3>
+      ▸ Azure DevOps Engineer, CVS Health<br>
+      ▸ Building AI agents for deployment troubleshooting<br>
+      ▸ B.S. Cybersecurity, WGU (2027)<br>
+      ▸ Writing on <a href="https://medium.com/@akamdasi">Medium</a><br>
+      ▸ Open to remote U.S. DevOps and DevSecOps roles
+    </td>
   </tr>
 </table>
 
+## Impact at a glance
+
+<p align="center">
+  <img src="assets/impact.svg" alt="80%+ faster deployments, 35% lower MTTR, 99.98% uptime, environments in 2 hours" width="100%">
+</p>
+
 ## Tech stack
 
-**CI/CD and release**<br>
-<img src="https://img.shields.io/badge/Azure_Pipelines-121A2B?style=flat-square&logo=azurepipelines&logoColor=E3C27A" alt="Azure Pipelines">
-<img src="https://img.shields.io/badge/GitHub_Actions-121A2B?style=flat-square&logo=githubactions&logoColor=E3C27A" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/Jenkins-121A2B?style=flat-square&logo=jenkins&logoColor=E3C27A" alt="Jenkins">
-<img src="https://img.shields.io/badge/GitLab_CI%2FCD-121A2B?style=flat-square&logo=gitlab&logoColor=E3C27A" alt="GitLab CI/CD">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=azure,terraform,kubernetes,docker,githubactions,jenkins,gitlab,ansible&theme=dark" alt="Azure, Terraform, Kubernetes, Docker, GitHub Actions, Jenkins, GitLab, Ansible"><br>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,python,bash,powershell,linux,git,github&theme=dark" alt="Prometheus, Grafana, Python, Bash, PowerShell, Linux, Git, GitHub">
+</p>
 
-**Infrastructure as Code**<br>
-<img src="https://img.shields.io/badge/Terraform-121A2B?style=flat-square&logo=terraform&logoColor=E3C27A" alt="Terraform">
-<img src="https://img.shields.io/badge/ARM_templates-121A2B?style=flat-square" alt="ARM templates">
-<img src="https://img.shields.io/badge/Bicep-121A2B?style=flat-square" alt="Bicep">
-<img src="https://img.shields.io/badge/Ansible-121A2B?style=flat-square&logo=ansible&logoColor=E3C27A" alt="Ansible">
+<p align="center">
+  <img src="https://img.shields.io/badge/Azure_Pipelines-121A2B?style=flat-square&logo=azurepipelines&logoColor=E3C27A" alt="Azure Pipelines">
+  <img src="https://img.shields.io/badge/AKS-121A2B?style=flat-square&logo=kubernetes&logoColor=E3C27A" alt="AKS">
+  <img src="https://img.shields.io/badge/Helm-121A2B?style=flat-square&logo=helm&logoColor=E3C27A" alt="Helm">
+  <img src="https://img.shields.io/badge/Bicep-121A2B?style=flat-square" alt="Bicep">
+  <img src="https://img.shields.io/badge/ARM_templates-121A2B?style=flat-square" alt="ARM templates">
+  <img src="https://img.shields.io/badge/Azure_Policy-1F3A6B?style=flat-square" alt="Azure Policy">
+  <img src="https://img.shields.io/badge/Defender_for_Cloud-1F3A6B?style=flat-square" alt="Defender for Cloud">
+  <img src="https://img.shields.io/badge/Key_Vault-1F3A6B?style=flat-square" alt="Key Vault">
+  <img src="https://img.shields.io/badge/Entra_ID-1F3A6B?style=flat-square" alt="Entra ID">
+  <img src="https://img.shields.io/badge/SonarQube-1F3A6B?style=flat-square&logo=sonarqube&logoColor=E3C27A" alt="SonarQube">
+  <img src="https://img.shields.io/badge/Azure_Monitor-121A2B?style=flat-square" alt="Azure Monitor">
+  <img src="https://img.shields.io/badge/Claude_Code-121A2B?style=flat-square&logo=anthropic&logoColor=E3C27A" alt="Claude Code">
+  <img src="https://img.shields.io/badge/MCP-121A2B?style=flat-square" alt="MCP">
+  <img src="https://img.shields.io/badge/n8n-121A2B?style=flat-square&logo=n8n&logoColor=E3C27A" alt="n8n">
+</p>
 
-**Containers and observability**<br>
-<img src="https://img.shields.io/badge/AKS-121A2B?style=flat-square&logo=kubernetes&logoColor=E3C27A" alt="AKS">
-<img src="https://img.shields.io/badge/Docker-121A2B?style=flat-square&logo=docker&logoColor=E3C27A" alt="Docker">
-<img src="https://img.shields.io/badge/Helm-121A2B?style=flat-square&logo=helm&logoColor=E3C27A" alt="Helm">
-<img src="https://img.shields.io/badge/Azure_Monitor-121A2B?style=flat-square" alt="Azure Monitor">
-<img src="https://img.shields.io/badge/Grafana-121A2B?style=flat-square&logo=grafana&logoColor=E3C27A" alt="Grafana">
-<img src="https://img.shields.io/badge/Prometheus-121A2B?style=flat-square&logo=prometheus&logoColor=E3C27A" alt="Prometheus">
+## Latest writing
 
-**DevSecOps and identity**<br>
-<img src="https://img.shields.io/badge/Azure_Policy-1F3A6B?style=flat-square" alt="Azure Policy">
-<img src="https://img.shields.io/badge/Defender_for_Cloud-1F3A6B?style=flat-square" alt="Defender for Cloud">
-<img src="https://img.shields.io/badge/Key_Vault-1F3A6B?style=flat-square" alt="Key Vault">
-<img src="https://img.shields.io/badge/Entra_ID-1F3A6B?style=flat-square" alt="Entra ID">
-<img src="https://img.shields.io/badge/SonarQube-1F3A6B?style=flat-square&logo=sonarqube&logoColor=E3C27A" alt="SonarQube">
-
-**Scripting and AI automation**<br>
-<img src="https://img.shields.io/badge/Python-121A2B?style=flat-square&logo=python&logoColor=E3C27A" alt="Python">
-<img src="https://img.shields.io/badge/PowerShell-121A2B?style=flat-square" alt="PowerShell">
-<img src="https://img.shields.io/badge/Bash-121A2B?style=flat-square&logo=gnubash&logoColor=E3C27A" alt="Bash">
-<img src="https://img.shields.io/badge/Claude_Code-121A2B?style=flat-square&logo=anthropic&logoColor=E3C27A" alt="Claude Code">
-<img src="https://img.shields.io/badge/MCP-121A2B?style=flat-square" alt="MCP">
-<img src="https://img.shields.io/badge/n8n-121A2B?style=flat-square&logo=n8n&logoColor=E3C27A" alt="n8n">
+<table>
+  <tr>
+    <td width="45%"><a href="https://medium.com/@akamdasi/monthly-releases-to-weekly-the-pipelines-were-not-the-hard-part-8c6bd4ee1201"><img src="https://miro.medium.com/v2/resize:fit:1200/0*EVpHT7fYogXwscFc.png" alt="Monthly releases to weekly" width="100%"></a></td>
+    <td width="55%" valign="middle">
+      <h3><a href="https://medium.com/@akamdasi/monthly-releases-to-weekly-the-pipelines-were-not-the-hard-part-8c6bd4ee1201">Monthly Releases to Weekly: The Pipelines Were Not the Hard Part</a></h3>
+      Four decisions that made an Azure DevOps platform in healthcare faster and safer at the same time.<br><br>
+      <code>Azure DevOps</code> <code>DevSecOps</code> <code>Terraform</code> · 3 min read on Medium
+    </td>
+  </tr>
+</table>
 
 ## Featured projects
 
@@ -96,11 +110,11 @@ I also build AI agent applications that read pipeline and deployment logs, surfa
 
 ## Certifications
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/AZ--400-Azure_DevOps_Engineer_Expert-1F3A6B?style=for-the-badge&labelColor=E3C27A" alt="AZ-400 Azure DevOps Engineer Expert">
   <img src="https://img.shields.io/badge/AZ--305-Azure_Solutions_Architect_Expert-1F3A6B?style=for-the-badge&labelColor=E3C27A" alt="AZ-305 Azure Solutions Architect Expert">
 </p>
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/AZ--500-Security_Engineer-121A2B?style=flat-square" alt="AZ-500">
   <img src="https://img.shields.io/badge/AZ--700-Network_Engineer-121A2B?style=flat-square" alt="AZ-700">
   <img src="https://img.shields.io/badge/AZ--104-Administrator-121A2B?style=flat-square" alt="AZ-104">
@@ -109,11 +123,8 @@ I also build AI agent applications that read pipeline and deployment logs, surfa
   <img src="https://img.shields.io/badge/ITIL_4-Foundation-121A2B?style=flat-square" alt="ITIL 4 Foundation">
 </p>
 
-## Right now
+<br>
 
-- Building AI agents for deployment troubleshooting, with human-in-the-loop approvals
-- Studying for a B.S. in Cybersecurity and Information Assurance at Western Governors University (expected 2027)
-- Writing about DevOps and platform engineering on [Medium](https://medium.com/@akamdasi). Latest: [Some Tools Have to Come Before the Problem](https://medium.com/@akamdasi/some-tools-have-to-come-before-the-problem-d24748cf927e)
-- Open to fully remote U.S. Azure DevOps and DevSecOps roles
-
-<p align="center"><sub>Riverview, Florida · <a href="https://akamdasi.github.io">akamdasi.github.io</a></sub></p>
+<p align="center">
+  <a href="https://akamdasi.github.io"><img src="assets/footer.svg" alt="Let's build something together. akamdasi.github.io" width="100%"></a>
+</p>

@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://akamdasi.github.io"><img src="https://img.shields.io/badge/Portfolio-akamdasi.github.io-121A2B?style=for-the-badge&labelColor=E3C27A&logoColor=121A2B" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/dasiakam"><img src="https://img.shields.io/badge/LinkedIn-dasiakam-1F3A6B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://medium.com/@akamdasi"><img src="https://img.shields.io/badge/Medium-@akamdasi-121A2B?style=for-the-badge&logo=medium&logoColor=E3C27A" alt="Medium"></a>
   <a href="mailto:dasiakam@gmail.com"><img src="https://img.shields.io/badge/Email-dasiakam@gmail.com-121A2B?style=for-the-badge&logo=gmail&logoColor=E3C27A" alt="Email"></a>
 </p>
 
@@ -112,6 +113,7 @@ I also build AI agent applications that read pipeline and deployment logs, surfa
 
 - Building AI agents for deployment troubleshooting, with human-in-the-loop approvals
 - Studying for a B.S. in Cybersecurity and Information Assurance at Western Governors University (expected 2027)
+- Writing about DevOps and platform engineering on [Medium](https://medium.com/@akamdasi). Latest: [Some Tools Have to Come Before the Problem](https://medium.com/@akamdasi/some-tools-have-to-come-before-the-problem-d24748cf927e)
 - Open to fully remote U.S. Azure DevOps and DevSecOps roles
 
 <p align="center"><sub>Riverview, Florida · <a href="https://akamdasi.github.io">akamdasi.github.io</a></sub></p>

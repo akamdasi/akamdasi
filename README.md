@@ -23,7 +23,7 @@ I also build AI agent applications that read pipeline and deployment logs, surfa
     <td align="center" width="25%"><h2>80%+</h2><sub>faster deployments with policy-compliant Azure pipelines</sub></td>
     <td align="center" width="25%"><h2>35%</h2><sub>lower mean time to recovery across 150+ monthly failures</sub></td>
     <td align="center" width="25%"><h2>99.98%</h2><sub>uptime across 4 AKS clusters and 20 services</sub></td>
-    <td align="center" width="25%"><h2>2 days → 2 hrs</h2><sub>environment builds with Terraform across 12 environments</sub></td>
+    <td align="center" width="25%"><h2>2 hrs</h2><sub>environment builds with Terraform, down from 2 days</sub></td>
   </tr>
 </table>
 

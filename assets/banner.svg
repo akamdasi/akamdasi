@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Akam Dasi, Azure DevOps Engineer. Ship faster on Azure. Secure every release.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121A2B"/>
+      <stop offset="1" stop-color="#1B2A47"/>
+    </linearGradient>
+    <linearGradient id="rail" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1160" y2="0">
+      <stop offset="0" stop-color="#E3C27A" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#E3C27A" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#E3C27A" stop-opacity=".9"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
+  <circle cx="1080" cy="40" r="220" fill="#1F3A6B" opacity=".55"/>
+  <circle cx="1080" cy="40" r="120" fill="#1F3A6B" opacity=".6"/>
+
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="64" y="74" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#E3C27A">AZURE DEVOPS ENGINEER · DEVSECOPS</text>
+    <text x="62" y="150" font-size="72" fill="#FFFFFF">Akam Dasi</text>
+    <text x="64" y="200" font-size="29" fill="#C9CFDA">Ship faster on Azure. <tspan font-style="italic" fill="#E3C27A">Secure every release.</tspan></text>
+  </g>
+
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#C9CFDA" text-anchor="middle">
+    <line x1="40" y1="262" x2="1160" y2="262" stroke="url(#rail)" stroke-width="2"/>
+    <circle cx="300" cy="262" r="9" fill="#121A2B" stroke="#E3C27A" stroke-width="2.5"/>
+    <text x="300" y="295">COMMIT</text>
+    <circle cx="470" cy="262" r="9" fill="#121A2B" stroke="#E3C27A" stroke-width="2.5"/>
+    <text x="470" y="295">BUILD</text>
+    <circle cx="640" cy="262" r="9" fill="#121A2B" stroke="#E3C27A" stroke-width="2.5"/>
+    <text x="640" y="295">POLICY GATE</text>
+    <circle cx="810" cy="262" r="9" fill="#121A2B" stroke="#E3C27A" stroke-width="2.5"/>
+    <text x="810" y="295">SCAN</text>
+    <circle cx="980" cy="262" r="12" fill="#E3C27A"/>
+    <path d="M974 262l4.5 4.5 8-9" fill="none" stroke="#121A2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="980" y="295" fill="#E3C27A">DEPLOY</text>
+  </g>
+
+  <g transform="translate(1000 96)">
+    <path d="M60 0 L112 20 V62 C112 98 90 122 60 134 C30 122 8 98 8 62 V20 Z" fill="none" stroke="#E3C27A" stroke-width="3"/>
+    <path d="M40 66 l14 14 28-30" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

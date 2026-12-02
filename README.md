@@ -73,7 +73,7 @@
     <td width="45%"><a href="https://medium.com/@akamdasi/monthly-releases-to-weekly-the-pipelines-were-not-the-hard-part-8c6bd4ee1201"><img src="https://miro.medium.com/v2/resize:fit:1200/0*EVpHT7fYogXwscFc.png" alt="Monthly releases to weekly" width="100%"></a></td>
     <td width="55%" valign="middle">
       <h3><a href="https://medium.com/@akamdasi/monthly-releases-to-weekly-the-pipelines-were-not-the-hard-part-8c6bd4ee1201">Monthly Releases to Weekly: The Pipelines Were Not the Hard Part</a></h3>
-      Four decisions that made an Azure DevOps platform in healthcare faster and safer at the same time.<br><br>
+      Four decisions that made an enterprise Azure DevOps platform faster and safer at the same time.<br><br>
       <code>Azure DevOps</code> <code>DevSecOps</code> <code>Terraform</code> · 3 min read on Medium
     </td>
   </tr>

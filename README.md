@@ -19,7 +19,7 @@
   <tr>
     <td width="62%" valign="top">
       <h3>About me</h3>
-      I help engineering teams <b>ship faster on Azure while building security into the release process</b>. 8+ years in Azure DevOps, Infrastructure as Code and application delivery across healthcare and financial services, at <b>CVS Health, Accenture and Citi</b>.
+      I help engineering teams <b>ship faster on Azure while building security into the release process</b>. 8+ years in Azure DevOps, Infrastructure as Code and application delivery across healthcare and financial services, at <b>Comcast, Accenture and CVS Health</b>.
       <br><br>
       I also build AI agents that read pipeline and deployment logs, surface the likely root cause and suggest a fix, <b>with human approval before any change</b>.
       <br><br>
@@ -27,7 +27,7 @@
     </td>
     <td width="38%" valign="top">
       <h3>Right now</h3>
-      ▸ Azure DevOps Engineer, CVS Health<br>
+      ▸ Azure DevOps Engineer, Comcast<br>
       ▸ Building AI agents for deployment troubleshooting<br>
       ▸ B.S. Cybersecurity, WGU (2027)<br>
       ▸ Writing on <a href="https://medium.com/@akamdasi">Medium</a><br>
@@ -121,6 +121,8 @@
   <img src="https://img.shields.io/badge/CompTIA-Security%2B-121A2B?style=flat-square" alt="CompTIA Security+">
   <img src="https://img.shields.io/badge/CompTIA-Network%2B-121A2B?style=flat-square" alt="CompTIA Network+">
   <img src="https://img.shields.io/badge/ITIL_4-Foundation-121A2B?style=flat-square" alt="ITIL 4 Foundation">
+  <img src="https://img.shields.io/badge/HashiCorp-Terraform_Associate-121A2B?style=flat-square&logo=terraform&logoColor=E3C27A" alt="HashiCorp Terraform Associate">
+  <img src="https://img.shields.io/badge/CKA-Certified_Kubernetes_Administrator-121A2B?style=flat-square&logo=kubernetes&logoColor=E3C27A" alt="Certified Kubernetes Administrator (CKA)">
 </p>
 
 <br>

@@ -29,7 +29,6 @@
       <h3>Right now</h3>
       ▸ Azure DevOps Engineer, Comcast<br>
       ▸ Building AI agents for deployment troubleshooting<br>
-      ▸ B.S. Cybersecurity, WGU (2027)<br>
       ▸ Writing on <a href="https://medium.com/@akamdasi">Medium</a><br>
       ▸ Open to remote U.S. DevOps and DevSecOps roles
     </td>

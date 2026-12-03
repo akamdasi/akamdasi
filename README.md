@@ -19,7 +19,7 @@
   <tr>
     <td width="62%" valign="top">
       <h3>About me</h3>
-      I help engineering teams <b>ship faster on Azure while building security into the release process</b>. 8+ years in Azure DevOps, Infrastructure as Code and application delivery across healthcare and financial services, at <b>Comcast, Accenture and CVS Health</b>.
+      I help engineering teams <b>ship faster on Azure while building security into the release process</b>. 8+ years in Azure DevOps, Infrastructure as Code and application delivery across healthcare and financial services, at <b>Comcast, Accenture and CVS Health</b>, including moving <b>50+ workloads</b> from on-premises data centers to Azure.
       <br><br>
       I also build AI agents that read pipeline and deployment logs, surface the likely root cause and suggest a fix, <b>with human approval before any change</b>.
       <br><br>
@@ -52,6 +52,8 @@
   <img src="https://img.shields.io/badge/Azure_Pipelines-121A2B?style=flat-square&logo=azurepipelines&logoColor=E3C27A" alt="Azure Pipelines">
   <img src="https://img.shields.io/badge/AKS-121A2B?style=flat-square&logo=kubernetes&logoColor=E3C27A" alt="AKS">
   <img src="https://img.shields.io/badge/Helm-121A2B?style=flat-square&logo=helm&logoColor=E3C27A" alt="Helm">
+  <img src="https://img.shields.io/badge/ACR-121A2B?style=flat-square" alt="Azure Container Registry">
+  <img src="https://img.shields.io/badge/Azure_Boards-121A2B?style=flat-square" alt="Azure Boards">
   <img src="https://img.shields.io/badge/Bicep-121A2B?style=flat-square" alt="Bicep">
   <img src="https://img.shields.io/badge/ARM_templates-121A2B?style=flat-square" alt="ARM templates">
   <img src="https://img.shields.io/badge/Azure_Policy-1F3A6B?style=flat-square" alt="Azure Policy">
@@ -122,6 +124,7 @@
   <img src="https://img.shields.io/badge/ITIL_4-Foundation-121A2B?style=flat-square" alt="ITIL 4 Foundation">
   <img src="https://img.shields.io/badge/HashiCorp-Terraform_Associate-121A2B?style=flat-square&logo=terraform&logoColor=E3C27A" alt="HashiCorp Terraform Associate">
   <img src="https://img.shields.io/badge/CKA-Certified_Kubernetes_Administrator-121A2B?style=flat-square&logo=kubernetes&logoColor=E3C27A" alt="Certified Kubernetes Administrator (CKA)">
+  <img src="https://img.shields.io/badge/PSM_I-Professional_Scrum_Master-121A2B?style=flat-square&logo=scrumalliance&logoColor=E3C27A" alt="Professional Scrum Master I (PSM I)">
 </p>
 
 <br>

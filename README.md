@@ -90,9 +90,9 @@
       <code>agentic-ai</code> <code>ai-security</code> <code>devsecops</code> <code>platform-engineering</code>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/akamdasi/IAM-Lab-Projects">IAM Lab Projects</a></h3>
-      Hands-on projects in identity and access management.<br><br>
-      <code>iam</code> <code>identity</code> <code>access-management</code>
+      <h3><a href="https://github.com/akamdasi/akamdasi.github.io">Portfolio Website</a></h3>
+      Source for akamdasi.github.io: experience, case studies, certifications and résumé.<br><br>
+      <code>portfolio</code> <code>html</code> <code>github-pages</code>
     </td>
   </tr>
   <tr>

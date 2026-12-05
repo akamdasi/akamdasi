@@ -21,6 +21,8 @@
       <h3>About me</h3>
       I help engineering teams <b>ship faster on Azure while building security into the release process</b>. 8+ years in Azure DevOps, Infrastructure as Code and application delivery across healthcare and financial services, at <b>Comcast, Accenture and CVS Health</b>, including moving <b>50+ workloads</b> from on-premises data centers to Azure.
       <br><br>
+      On the security side, I hold the AZ-500 and work with <b>Microsoft Sentinel, Defender for Cloud, Microsoft Purview, Conditional Access and PIM</b> for security monitoring, vulnerability management and identity controls.
+      <br><br>
       I also build AI agents that read pipeline and deployment logs, surface the likely root cause and suggest a fix, <b>with human approval before any change</b>.
       <br><br>
       <i>"Make the safe path the easy path, and speed follows."</i>
@@ -30,7 +32,7 @@
       ▸ Azure DevOps Engineer, Comcast<br>
       ▸ Building AI agents for deployment troubleshooting<br>
       ▸ Writing on <a href="https://medium.com/@akamdasi">Medium</a><br>
-      ▸ Open to remote U.S. DevOps and DevSecOps roles
+      ▸ Open to remote U.S. DevOps, DevSecOps and cloud security roles
     </td>
   </tr>
 </table>
@@ -60,6 +62,10 @@
   <img src="https://img.shields.io/badge/Defender_for_Cloud-1F3A6B?style=flat-square" alt="Defender for Cloud">
   <img src="https://img.shields.io/badge/Key_Vault-1F3A6B?style=flat-square" alt="Key Vault">
   <img src="https://img.shields.io/badge/Entra_ID-1F3A6B?style=flat-square" alt="Entra ID">
+  <img src="https://img.shields.io/badge/Conditional_Access-1F3A6B?style=flat-square" alt="Conditional Access">
+  <img src="https://img.shields.io/badge/PIM-1F3A6B?style=flat-square" alt="Privileged Identity Management">
+  <img src="https://img.shields.io/badge/Sentinel-1F3A6B?style=flat-square" alt="Microsoft Sentinel">
+  <img src="https://img.shields.io/badge/Purview-1F3A6B?style=flat-square" alt="Microsoft Purview">
   <img src="https://img.shields.io/badge/SonarQube-1F3A6B?style=flat-square&logo=sonarqube&logoColor=E3C27A" alt="SonarQube">
   <img src="https://img.shields.io/badge/Azure_Monitor-121A2B?style=flat-square" alt="Azure Monitor">
   <img src="https://img.shields.io/badge/Claude_Code-121A2B?style=flat-square&logo=anthropic&logoColor=E3C27A" alt="Claude Code">

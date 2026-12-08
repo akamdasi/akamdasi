@@ -19,9 +19,9 @@
   <tr>
     <td width="62%" valign="top">
       <h3>About me</h3>
-      I help engineering teams <b>ship faster on Azure while building security into the release process</b>. 8+ years in Azure DevOps, Infrastructure as Code and application delivery across healthcare and financial services, at <b>Comcast, Accenture and CVS Health</b>, including moving <b>50+ workloads</b> from on-premises data centers to Azure.
+      I help engineering teams <b>ship faster on Azure while building security into the release process</b>. 8+ years, since August 2018, in Azure DevOps, Infrastructure as Code and application delivery across regulated healthcare and financial services, at <b>Comcast, Accenture and CVS Health</b>, including moving <b>50+ workloads</b> from on-premises data centers to Azure.
       <br><br>
-      On the security side, I hold the AZ-500 and work with <b>Microsoft Sentinel, Defender for Cloud, Microsoft Purview, Conditional Access and PIM</b> for security monitoring, vulnerability management and identity controls. I also investigate security alerts, track vulnerability fixes with system owners, and have working knowledge of <b>AWS IAM and GCP IAM</b>.
+      On the security side, I hold the AZ-500 and work with <b>Entra ID, Conditional Access, PIM, Microsoft Sentinel, Defender for Cloud and Microsoft Purview</b> for identity controls, security monitoring and vulnerability management. I also investigate security alerts and track vulnerability fixes with system owners. With a Bachelor of Engineering in Network Engineering, I still design and secure Azure networks (hub-and-spoke, NSGs, Application Gateway and private endpoints). I have working knowledge of <b>ISO 27001 Annex A controls</b>, AWS IAM and GCP IAM.
       <br><br>
       I also build AI agents that read pipeline and deployment logs, surface the likely root cause and suggest a fix, <b>with human approval before any change</b>.
       <br><br>
@@ -32,7 +32,7 @@
       ▸ Azure DevOps Engineer, Comcast<br>
       ▸ Building AI agents for deployment troubleshooting<br>
       ▸ Writing on <a href="https://medium.com/@akamdasi">Medium</a><br>
-      ▸ Open to remote U.S. DevOps, DevSecOps and cloud security roles
+      ▸ Open to remote roles: Azure DevOps Engineer, Cloud Engineer, Cloud Security Engineer, Azure Security Engineer or IAM Engineer
     </td>
   </tr>
 </table>
@@ -54,6 +54,7 @@
   <img src="https://img.shields.io/badge/Azure_Pipelines-121A2B?style=flat-square&logo=azurepipelines&logoColor=E3C27A" alt="Azure Pipelines">
   <img src="https://img.shields.io/badge/AKS-121A2B?style=flat-square&logo=kubernetes&logoColor=E3C27A" alt="AKS">
   <img src="https://img.shields.io/badge/Helm-121A2B?style=flat-square&logo=helm&logoColor=E3C27A" alt="Helm">
+  <img src="https://img.shields.io/badge/GitOps_(FluxCD)-121A2B?style=flat-square&logo=flux&logoColor=E3C27A" alt="GitOps (FluxCD)">
   <img src="https://img.shields.io/badge/ACR-121A2B?style=flat-square" alt="Azure Container Registry">
   <img src="https://img.shields.io/badge/Azure_Boards-121A2B?style=flat-square" alt="Azure Boards">
   <img src="https://img.shields.io/badge/Bicep-121A2B?style=flat-square" alt="Bicep">
@@ -68,6 +69,11 @@
   <img src="https://img.shields.io/badge/Purview-1F3A6B?style=flat-square" alt="Microsoft Purview">
   <img src="https://img.shields.io/badge/Incident_Response-1F3A6B?style=flat-square" alt="Incident Response">
   <img src="https://img.shields.io/badge/SSO-1F3A6B?style=flat-square" alt="Single Sign-On (SSO)">
+  <img src="https://img.shields.io/badge/Okta-1F3A6B?style=flat-square&logo=okta&logoColor=E3C27A" alt="Okta">
+  <img src="https://img.shields.io/badge/Network_Security-1F3A6B?style=flat-square" alt="Network security">
+  <img src="https://img.shields.io/badge/Private_Endpoints-1F3A6B?style=flat-square" alt="Private endpoints">
+  <img src="https://img.shields.io/badge/Landing_Zones-1F3A6B?style=flat-square" alt="Azure Landing Zones">
+  <img src="https://img.shields.io/badge/ISO_27001-1F3A6B?style=flat-square" alt="ISO 27001 (working knowledge)">
   <img src="https://img.shields.io/badge/SonarQube-1F3A6B?style=flat-square&logo=sonarqube&logoColor=E3C27A" alt="SonarQube">
   <img src="https://img.shields.io/badge/Azure_Monitor-121A2B?style=flat-square" alt="Azure Monitor">
   <img src="https://img.shields.io/badge/Claude_Code-121A2B?style=flat-square&logo=anthropic&logoColor=E3C27A" alt="Claude Code">

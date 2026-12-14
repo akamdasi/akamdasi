@@ -19,11 +19,11 @@
   <tr>
     <td width="62%" valign="top">
       <h3>About me</h3>
-      I help engineering teams <b>ship faster on Azure while building security into the release process</b>. 8+ years, since August 2018, in Azure DevOps, Infrastructure as Code and application delivery across regulated healthcare and financial services, at <b>Comcast, Accenture and CVS Health</b>, including moving <b>50+ workloads</b> from on-premises data centers to Azure.
+      I'm a <b>Senior Azure DevOps and Platform Engineer</b> who helps engineering teams <b>ship faster on Azure while building security into the release process</b>. 8+ years, since August 2018, designing, automating, securing and operating enterprise cloud infrastructure (AKS, Terraform, GitOps, CI/CD, SRE and DevSecOps) across regulated healthcare and financial services, at <b>Comcast, Accenture and CVS Health</b>, including moving <b>50+ workloads</b> from on-premises data centers to Azure.
       <br><br>
       On the security side, I hold the AZ-500 and work with <b>Entra ID, Conditional Access, PIM, Microsoft Sentinel, Defender for Cloud and Microsoft Purview</b> for identity controls, security monitoring and vulnerability management. I also investigate security alerts and track vulnerability fixes with system owners. With a Bachelor of Engineering in Network Engineering, I still design and secure Azure networks (hub-and-spoke, NSGs, Application Gateway and private endpoints). I have working knowledge of <b>ISO 27001 Annex A controls</b>, AWS IAM and GCP IAM.
       <br><br>
-      I also build AI agents that read pipeline and deployment logs, surface the likely root cause and suggest a fix, <b>with human approval before any change</b>.
+      I also build AI agents that read pipeline and deployment logs, surface the likely root cause and suggest a fix, <b>with human approval before any change</b>. In my home lab I run Proxmox on a Dell PowerEdge server and build AI automation workflows with Claude Code, n8n, Python and the OpenAI and Anthropic APIs.
       <br><br>
       <i>"Make the safe path the easy path, and speed follows."</i>
     </td>
@@ -31,8 +31,9 @@
       <h3>Right now</h3>
       ▸ Azure DevOps Engineer, Comcast<br>
       ▸ Building AI agents for deployment troubleshooting<br>
+      ▸ Home lab: Proxmox on a Dell PowerEdge server<br>
       ▸ Writing on <a href="https://medium.com/@akamdasi">Medium</a><br>
-      ▸ Open to remote roles: Azure DevOps Engineer, Cloud Engineer, Cloud Security Engineer, Azure Security Engineer or IAM Engineer
+      ▸ Open to remote roles: Azure DevOps Engineer, Platform Engineer, Site Reliability Engineer, Cloud Engineer, Cloud Security Engineer or IAM Engineer
     </td>
   </tr>
 </table>
@@ -79,6 +80,33 @@
   <img src="https://img.shields.io/badge/Claude_Code-121A2B?style=flat-square&logo=anthropic&logoColor=E3C27A" alt="Claude Code">
   <img src="https://img.shields.io/badge/MCP-121A2B?style=flat-square" alt="MCP">
   <img src="https://img.shields.io/badge/n8n-121A2B?style=flat-square&logo=n8n&logoColor=E3C27A" alt="n8n">
+  <img src="https://img.shields.io/badge/SRE-121A2B?style=flat-square" alt="SRE">
+  <img src="https://img.shields.io/badge/Datadog-121A2B?style=flat-square&logo=datadog&logoColor=E3C27A" alt="Datadog">
+  <img src="https://img.shields.io/badge/Splunk-121A2B?style=flat-square&logo=splunk&logoColor=E3C27A" alt="Splunk">
+  <img src="https://img.shields.io/badge/Trivy-121A2B?style=flat-square" alt="Trivy">
+  <img src="https://img.shields.io/badge/Checkov-121A2B?style=flat-square" alt="Checkov">
+  <img src="https://img.shields.io/badge/Proxmox-121A2B?style=flat-square&logo=proxmox&logoColor=E3C27A" alt="Proxmox">
+  <img src="https://img.shields.io/badge/OpenAI_API-121A2B?style=flat-square&logo=openai&logoColor=E3C27A" alt="OpenAI API">
+  <img src="https://img.shields.io/badge/Anthropic_API-121A2B?style=flat-square&logo=anthropic&logoColor=E3C27A" alt="Anthropic API">
+</p>
+
+<p align="center"><b>Familiarity:</b><br>
+  <img src="https://img.shields.io/badge/Argo_CD-2A3550?style=flat-square" alt="Argo CD">
+  <img src="https://img.shields.io/badge/Istio-2A3550?style=flat-square" alt="Istio">
+  <img src="https://img.shields.io/badge/KEDA-2A3550?style=flat-square" alt="KEDA">
+  <img src="https://img.shields.io/badge/HPA-2A3550?style=flat-square" alt="HPA">
+  <img src="https://img.shields.io/badge/Kubernetes_Operators-2A3550?style=flat-square" alt="Kubernetes Operators">
+  <img src="https://img.shields.io/badge/Kyverno-2A3550?style=flat-square" alt="Kyverno">
+  <img src="https://img.shields.io/badge/OPA_Gatekeeper-2A3550?style=flat-square" alt="OPA Gatekeeper">
+  <img src="https://img.shields.io/badge/mTLS-2A3550?style=flat-square" alt="mTLS">
+  <img src="https://img.shields.io/badge/OpenTelemetry-2A3550?style=flat-square" alt="OpenTelemetry">
+  <img src="https://img.shields.io/badge/SLIs_and_error_budgets-2A3550?style=flat-square" alt="SLIs and error budgets">
+  <img src="https://img.shields.io/badge/Backstage-2A3550?style=flat-square" alt="Backstage">
+  <img src="https://img.shields.io/badge/Internal_Developer_Platform-2A3550?style=flat-square" alt="Internal Developer Platform">
+  <img src="https://img.shields.io/badge/SBOM-2A3550?style=flat-square" alt="SBOM">
+  <img src="https://img.shields.io/badge/Supply_Chain_Security-2A3550?style=flat-square" alt="Supply Chain Security">
+  <img src="https://img.shields.io/badge/RAG-2A3550?style=flat-square" alt="RAG">
+  <img src="https://img.shields.io/badge/LLM_Observability-2A3550?style=flat-square" alt="LLM Observability">
 </p>
 
 ## Latest writing
